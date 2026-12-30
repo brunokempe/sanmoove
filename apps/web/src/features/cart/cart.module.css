@@ -1,0 +1,151 @@
+.location {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sm-space-1);
+  min-width: 0;
+  min-height: 2.75rem;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-size: var(--sm-text-sm);
+  white-space: nowrap;
+  cursor: pointer;
+}
+.location svg {
+  flex: none;
+}
+.location span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.location:hover {
+  text-decoration: underline;
+}
+.inlineForm {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--sm-space-2);
+  align-items: start;
+}
+.inlineForm button {
+  margin-top: 1.5rem;
+}
+.estimate {
+  display: grid;
+  gap: var(--sm-space-3);
+}
+.options {
+  display: grid;
+  list-style: none;
+}
+.options li {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--sm-space-3);
+  padding: var(--sm-space-2) 0;
+  border-top: 1px solid var(--sm-color-line);
+}
+.options small {
+  display: block;
+  color: var(--sm-color-text-muted);
+  font-size: var(--sm-text-sm);
+}
+.note {
+  color: var(--sm-color-text-muted);
+  font-size: var(--sm-text-sm);
+}
+.problem {
+  color: var(--sm-color-danger);
+  font-size: var(--sm-text-sm);
+  font-weight: 500;
+}
+.page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 23rem;
+  gap: var(--sm-space-5);
+  align-items: start;
+}
+.items {
+  display: grid;
+  gap: var(--sm-space-3);
+}
+.items h1 {
+  font-size: var(--sm-text-2xl);
+}
+.item {
+  display: grid;
+  grid-template-columns: 5rem minmax(0, 1fr) auto 6.5rem;
+  gap: var(--sm-space-4);
+  align-items: center;
+  padding: var(--sm-space-4);
+}
+.thumbnail {
+  border-radius: 14px 4px 14px 4px;
+  overflow: hidden;
+}
+.itemInfo {
+  display: grid;
+  justify-items: start;
+  gap: var(--sm-space-1);
+}
+.itemInfo > a {
+  font-weight: 600;
+  text-decoration: none;
+}
+.itemInfo > a:hover {
+  text-decoration: underline;
+}
+.remove {
+  margin-left: calc(var(--sm-space-3) * -1);
+}
+.itemTotal {
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
+.summary {
+  display: grid;
+  gap: var(--sm-space-4);
+}
+.summary h2 {
+  font-size: var(--sm-text-lg);
+}
+.summary dl {
+  display: grid;
+  gap: var(--sm-space-2);
+}
+.summary dl > div {
+  display: flex;
+  justify-content: space-between;
+  font-variant-numeric: tabular-nums;
+}
+.summary .total {
+  padding-top: var(--sm-space-3);
+  border-top: 1px solid var(--sm-color-line);
+  font-size: var(--sm-text-lg);
+  font-weight: 600;
+}
+.couponApplied {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--sm-space-1) var(--sm-space-1) var(--sm-space-1) var(--sm-space-3);
+  border-radius: var(--sm-radius-md);
+  background: var(--sm-color-success-soft);
+  color: var(--sm-color-success);
+}
+@media (max-width: 60rem) {
+  .page {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 40rem) {
+  .item {
+    grid-template-columns: 4.5rem minmax(0, 1fr);
+  }
+  .item > :nth-child(3) {
+    justify-self: start;
+  }
+  .itemTotal {
+    align-self: center;
+  }
+}

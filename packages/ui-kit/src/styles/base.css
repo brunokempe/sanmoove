@@ -1,0 +1,79 @@
+@import '@fontsource/metropolis/latin-400.css';
+@import '@fontsource/metropolis/latin-500.css';
+@import '@fontsource/metropolis/latin-600.css';
+@import '@fontsource/metropolis/latin-700.css';
+@import '@fontsource/metropolis/latin-800-italic.css';
+
+/* A Metropolis desenha o "_" por cima da letra vizinha: "san_moove" virava "sanmoove". */
+@font-face {
+  font-family: 'Underscore Fix';
+  src: url('@fontsource/montserrat/files/montserrat-latin-500-normal.woff2') format('woff2');
+  font-weight: 400 800;
+  font-display: swap;
+  unicode-range: U+5F;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+h1,
+h2,
+h3,
+p,
+figure,
+fieldset,
+ul,
+ol,
+dl,
+dd {
+  margin: 0;
+  padding: 0;
+}
+fieldset {
+  border: 0;
+  min-width: 0;
+}
+h1,
+h2,
+h3 {
+  line-height: 1.15;
+  text-wrap: balance;
+}
+p,
+li {
+  line-height: 1.55;
+}
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+a {
+  color: inherit;
+}
+:focus-visible {
+  outline: 3px solid var(--sm-color-focus);
+  outline-offset: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

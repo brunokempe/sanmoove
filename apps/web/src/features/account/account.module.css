@@ -1,0 +1,31 @@
+.gate {
+  display: grid;
+  gap: var(--sm-space-4);
+  width: min(26rem, 100%);
+  margin: 0 auto;
+}
+.gate h1 {
+  font-size: var(--sm-text-xl);
+  overflow-wrap: anywhere;
+}
+.form {
+  display: grid;
+  gap: var(--sm-space-4);
+}
+.divider {
+  display: flex;
+  align-items: center;
+  gap: var(--sm-space-3);
+  color: var(--sm-color-text-muted);
+  font-size: var(--sm-text-sm);
+}
+.divider::before,
+.divider::after {
+  content: '';
+  flex: 1;
+  border-top: 1px solid var(--sm-color-line);
+}
+.note {
+  color: var(--sm-color-text-muted);
+  font-size: var(--sm-text-sm);
+}

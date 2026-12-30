@@ -1,0 +1,33 @@
+.price {
+  font-variant-numeric: tabular-nums;
+}
+.before {
+  display: block;
+  color: var(--sm-color-text-muted);
+  font-size: var(--sm-text-sm);
+}
+.current {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 var(--sm-space-2);
+  font-weight: 600;
+  line-height: 1.25;
+}
+.md .current {
+  font-size: var(--sm-text-lg);
+}
+.lg .current {
+  font-size: var(--sm-text-2xl);
+}
+.off {
+  color: var(--sm-color-accent-text);
+  font-size: var(--sm-text-sm);
+}
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}

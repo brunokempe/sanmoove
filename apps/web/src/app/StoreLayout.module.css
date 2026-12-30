@@ -1,0 +1,27 @@
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+}
+.main {
+  flex: 1;
+  width: 100%;
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: var(--sm-space-5) var(--sm-space-5) var(--sm-space-10);
+}
+.skip {
+  position: absolute;
+  left: -100vw;
+  z-index: 10;
+  padding: var(--sm-space-3) var(--sm-space-4);
+  background: var(--sm-color-surface);
+}
+.skip:focus {
+  left: var(--sm-space-4);
+}
+@media (max-width: 48rem) {
+  .main {
+    padding: var(--sm-space-4) var(--sm-space-4) var(--sm-space-8);
+  }
+}

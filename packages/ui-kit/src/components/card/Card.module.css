@@ -1,0 +1,6 @@
+.card {
+  padding: var(--sm-space-5);
+  border-radius: var(--sm-radius-md);
+  background: var(--sm-color-surface);
+  box-shadow: var(--sm-shadow-raised);
+}

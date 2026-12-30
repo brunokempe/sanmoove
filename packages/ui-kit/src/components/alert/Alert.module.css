@@ -1,0 +1,21 @@
+.alert {
+  padding: var(--sm-space-3) var(--sm-space-4);
+  border-radius: var(--sm-radius-md);
+  line-height: 1.5;
+}
+.info {
+  background: var(--sm-color-primary-soft);
+  color: var(--sm-color-on-primary-soft);
+}
+.success {
+  background: var(--sm-color-success-soft);
+  color: var(--sm-color-success);
+}
+.warning {
+  background: var(--sm-color-warning-soft);
+  color: var(--sm-color-warning);
+}
+.danger {
+  background: var(--sm-color-danger-soft);
+  color: var(--sm-color-danger);
+}

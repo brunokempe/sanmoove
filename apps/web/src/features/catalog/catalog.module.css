@@ -1,0 +1,172 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(13.5rem, 46%), 1fr));
+  gap: var(--sm-space-4);
+}
+.image,
+.placeholder {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+.placeholder {
+  display: grid;
+  place-items: center;
+  background: var(--sm-color-surface-sunken);
+  color: var(--sm-color-line);
+}
+.placeholder svg {
+  width: 42%;
+}
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--sm-radius-ribbon);
+  background: var(--sm-color-surface);
+  box-shadow: var(--sm-shadow-raised);
+  overflow: hidden;
+}
+.card:has(a:focus-visible) {
+  outline: 3px solid var(--sm-color-focus);
+  outline-offset: 2px;
+}
+.cardBody {
+  display: grid;
+  gap: var(--sm-space-1);
+  padding: var(--sm-space-4);
+}
+.cardName {
+  font-size: var(--sm-text-md);
+  font-weight: 500;
+}
+.cardName a {
+  outline: 0;
+  text-decoration: none;
+}
+.cardName a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+.card:hover .cardName a {
+  text-decoration: underline;
+}
+.installments,
+.freeShipping {
+  color: var(--sm-color-success);
+  font-size: var(--sm-text-sm);
+}
+.freeShipping {
+  font-weight: 600;
+}
+.cardNote {
+  color: var(--sm-color-text-muted);
+  font-size: var(--sm-text-sm);
+}
+.shelfHeader {
+  display: flex;
+  align-items: baseline;
+  gap: var(--sm-space-4);
+  margin-bottom: var(--sm-space-4);
+}
+.shelfHeader h2 {
+  font-size: var(--sm-text-xl);
+}
+.catalog {
+  display: grid;
+  grid-template-columns: 14rem minmax(0, 1fr);
+  gap: var(--sm-space-6);
+}
+.toolbar {
+  display: flex;
+  align-items: end;
+  gap: var(--sm-space-4);
+  margin-bottom: var(--sm-space-5);
+}
+.toolbar > div:first-child {
+  margin-right: auto;
+}
+.toolbar h1 {
+  font-size: var(--sm-text-2xl);
+  overflow-wrap: anywhere;
+}
+.toolbar p {
+  color: var(--sm-color-text-muted);
+}
+.filterButton {
+  display: none;
+}
+.applyFilters {
+  position: sticky;
+  bottom: var(--sm-space-4);
+  margin-top: var(--sm-space-5);
+}
+.filters {
+  display: grid;
+  gap: var(--sm-space-5);
+}
+.filters legend {
+  margin-bottom: var(--sm-space-2);
+  padding: 0;
+  font-weight: 600;
+}
+.filterLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sm-space-1);
+}
+.filterCount {
+  color: var(--sm-color-text-muted);
+  font-size: var(--sm-text-sm);
+}
+.swatch {
+  width: 1rem;
+  height: 1rem;
+  border: 1px solid var(--sm-color-line-strong);
+  border-radius: 50%;
+}
+.sizes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sm-space-2);
+}
+.sizes button {
+  min-width: 2.75rem;
+  min-height: 2.5rem;
+  padding: 0 var(--sm-space-2);
+  border: 1px solid var(--sm-color-line-strong);
+  border-radius: var(--sm-radius-md);
+  background: var(--sm-color-surface);
+  font-size: var(--sm-text-sm);
+  cursor: pointer;
+}
+.sizes [aria-pressed='true'] {
+  border-color: var(--sm-color-primary);
+  background: var(--sm-color-primary);
+  color: var(--sm-color-on-primary);
+}
+@media (max-width: 60rem) {
+  .catalog {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .sidebar {
+    display: none;
+  }
+  .filterButton {
+    display: inline-flex;
+  }
+  .toolbar {
+    flex-wrap: wrap;
+  }
+  .toolbar > div:first-child {
+    flex-basis: 100%;
+  }
+  .grid {
+    gap: var(--sm-space-3);
+  }
+  .cardBody {
+    padding: var(--sm-space-3);
+  }
+}

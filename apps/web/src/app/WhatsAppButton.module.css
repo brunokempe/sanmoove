@@ -1,0 +1,26 @@
+.button {
+  position: fixed;
+  right: var(--sm-space-4);
+  bottom: var(--sm-space-4);
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: var(--sm-space-2);
+  min-height: 3.25rem;
+  padding: 0 var(--sm-space-4);
+  border-radius: var(--sm-radius-pill);
+  background: var(--sm-color-success);
+  color: var(--sm-color-surface);
+  font-size: var(--sm-text-sm);
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: var(--sm-shadow-overlay);
+}
+@media (max-width: 48rem) {
+  .label {
+    display: none;
+  }
+  .button {
+    padding: 0 0.875rem;
+  }
+}

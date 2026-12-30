@@ -1,0 +1,7 @@
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sm-space-4);
+  padding: var(--sm-space-5) 0;
+}
